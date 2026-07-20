@@ -1,0 +1,83 @@
+* {
+    margin: 0%;
+}
+
+body {
+
+
+
+
+    background: #540c73;
+
+    color: rgb(245, 240, 255);
+    
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+
+
+
+    .titulo {
+        font-family: "Black Ops One", system-ui;
+        color: rgb(255, 255, 56);
+    }
+
+    .menu {
+        background: #020024;
+
+        background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(72, 40, 187, 1) 52%, rgba(2, 0, 36, 1) 100%);
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+
+    }
+
+    .imagen img {
+        width: 100px
+    }
+
+
+
+    #sinister {
+        /* fuente inimaginable */
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+    .producto ul {
+        display: flex;
+        gap:10px;
+        list-style: none;
+
+    }
+
+
+    .cuerpo img {
+        width: 100%;
+        height: 800px;
+    }
+
+    .texto {
+        font-family: "Montenegrin Gothic One", serif;
+        font-size: 50px;
+  
+        position: absolute;
+        inset: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+    }
+
+    .final {
+        background: #020024;
+
+        background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(72, 40, 187, 1) 52%, rgba(2, 0, 36, 1) 100%);
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+
+    }
+
+
+
+
+}
