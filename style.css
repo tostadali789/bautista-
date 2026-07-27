@@ -10,7 +10,7 @@ body {
     background: #540c73;
 
     color: rgb(245, 240, 255);
-    
+
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
     text-align: center;
 
@@ -44,7 +44,7 @@ body {
 
     .producto ul {
         display: flex;
-        gap:10px;
+        gap: 10px;
         list-style: none;
 
     }
@@ -55,10 +55,15 @@ body {
         height: 800px;
     }
 
+    .item img {
+        width: 100px;
+        height: 100px;
+    }
+
     .texto {
         font-family: "Montenegrin Gothic One", serif;
         font-size: 50px;
-  
+
         position: absolute;
         inset: 0;
         display: flex;
